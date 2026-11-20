@@ -664,8 +664,9 @@ Underslung Grenade Launcher | Grenade | 2×ammo | 27 | Move Action | Martial | I
 Dart Gun | Dart | 2×ammo | 27 | Free Action | Simple | Information | 1 | 3 | 1 | 70cm | 20 | Ready
 Light Pressurized Flamethrower | Burning Oil or Napalm | 3*ammo | 25 | free or 2 rounds (20) | Martial | Steam | 1 | n/a | 20 | 50cm | 100 | Spray Mode
 Heavy Pressurized Flamethrower | Burning Oil or Napalm | 4*ammo | 33 | free or 2 rounds (30) | Martial | Steam | 1 | n/a | 37.5 | 1m | 200 | 3-round burst mode, Spray Mode
-Laser | Coherent Light | rating×ammo | 167 | Free Action | Simple | Solar | 1 | 6 | rating + power source | Varies | 100 | Unlimited Range, Energy Cost: rating, Auto-aim, Ready
-Blaster | Plasma Blast | rating×ammo | 100 | Free Action | Simple | Star | 1 | 6 | rating/2 + power source | 30cm | 70 | Burst Mode, Spray Mode (100), Energy Cost: rating/2, Auto-aim, Ready
+Oversized Laser | Coherent Light | rating×ammo | 150 | Free Action | Simple | Information | n/a | n/a | (10+rating)*50 + power source | 20 | rating*10^6 | Unlimited Range, Energy Cost: rating, Auto-aim, Aegis
+Laser | Coherent Light | rating×ammo | 200×length | Free Action | Simple | Solar | 1 | 6 | rating + power source | Varies | 100 | Unlimited Range, Energy Cost: rating, Auto-aim, Aegis, Ready
+Blaster | Plasma Blast | rating×ammo | 100 | Free Action | Simple | Star | 1 | 6 | rating/2 + power source | 30cm | 70 | Burst Mode, Spray Mode (100), Energy Cost: rating/2, Auto-aim, Aegis, Ready
 </div>
 
 #### Ammo
@@ -721,6 +722,12 @@ At least until the Economics suplement comes out
 #### Special
 
 Many weapons have special properties:
+
+#### Aegis
+
+Weapons with this property can be ordered into Aegis mode, in which case they will fire on incoming projectiles.  These shots count against how many it can fire on the wielder's next action.  It will not fire on coherent light, but will on anything else.  The incoming shot must come from at least 5 meters away.  The interception occurs either halfway between origin and target or at one range increment, whichever is closer.  Aegis shots automatically hit unless the projectile has evasive capabilities.
+
+Generally 20 points of fire damage will cause an incoming explosive to detonate prematurely and piercing damage exceeding a projectiles expected damage will render it ineffectual.
 
 ##### Aim During Reload
 
