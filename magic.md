@@ -635,6 +635,7 @@ When you climb, you move half (rather than a quarter) of your base speed.  You r
 |Feat | Prerequisites | Description |
 |--|-----|-------|
 |Soul Sight |  any active magic source, knowledge (religion) +5 | detect all souls and soul-like spirits and how they relate to your magic source |
+|Sight Sight |  Soul Sight | detect detection of you |
 |Body Sight | any active magic source, summoning | detect materials which would be valid targets for the Create Body effect of the Summoning school |
 |Elemental Sight |  any active magic source, two elemental schools | sense elements whose schools you know |
 |Life Sight |  druid or healing school, spellcraft +6, heal +6 | sense the presence and health of living beings |
@@ -697,6 +698,10 @@ Sight feats allow you to detect something using your magical senses.  The range 
 #### Soul Sight
 Prerequisite: any active magic source, knowledge (religion) +5    
 You can detect all souls and soul-like spirits and how they relate to your magic source. If you are a paladin, this means the extent to which they support or oppose your particular cause.  Activate this with knowledge(religion)
+
+#### Sight Sight
+Prerequisite: Soul Sight    
+You can detect whether any of the souls you can detect can detect you.  This includes if they can perceive your body via physical senses, or even indirectly (e.g. seeing your shadow).  Activate this with knowledge(religion).
 
 #### Body Sight
 Prerequisite: any active magic source, summoning    
@@ -1097,6 +1102,7 @@ Effects:
 3. Resist Fire and Cold: Target gains 3X ER to fire and cold (cost: X)
 4. Burning Weapon: Target weapon or ammunition deals an additional Xd6 fire damage (cost: 2*X)
 5. Manipulate Fire: Control which way if any a fire that currently fits within X cubic meters spreads (cost: 3+X)
+6. Endure: Target fire consumes 2^-X as much fuel and air while producing normal heat and light (cost: X)
 
 ## Elemental Metal
 
