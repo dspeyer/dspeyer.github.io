@@ -671,6 +671,7 @@ When you climb, you move half (rather than a quarter) of your base speed.  You r
 |Stable Enchanter |  artificer, mad scientist, mad biomancer or wizard; spellcraft 6 ranks | Your spell forms are especially stable and require less effort to maintain |
 |Perfectly Stable Enchanter  |  artificer, stable enchanter, spellcraft 9 ranks | structure your spells into completely stable forms, separate from yourself |
 |Arcane Strike |  Monk or Holy Warrior | You may cast a spell and make an attack as a single standard action |
+| Throw Spell | Arcane Strike, Proficiency with Throw | Form a spell into a semi-stable "ball" and then throw it |
 |Determined Caster |  monk, Bard or paladin | If you fail a spellcasting check, you can immediately try again (to cast the same spell) as a swift action |
 |Emotive Caster  |  Bard or paladin | Add your charisma bonus (if positive) to your maximum castable spell rating and to any save DCs from the spell |
 |Musical Duration |  Bard, perform (any music) +10 | Half-cost all duration metamagic while music lasts |
@@ -847,6 +848,10 @@ You can structure your spells into completely stable forms, separate from yourse
 #### Arcane Strike
 Prerequisite: Monk or Holy Warrior.     
 When you make a melee attack (including as part of e.g. a disarm attempt), you may cast a spell as part of the same action.   The spell and attack must have the same target. If the attack misses, the spell is wasted (but still paid for).
+
+#### Throw Spell
+Prerequisites: Arcane Strike, Proficiency with Throw    
+You can form a spell into a semi-stable "ball" and then throw it.  The ball is roughly half a meter in diameter and glows.  It has a base range increment of 60 meters (modified by strength as usual for throw attacks).  The spell effects the first valid target it hits, or an area centered on the first solid object it hits if area effect.  If combined with Chain Spell, it effects the first n valid targets.  Using this feat does not effect a spell's rating.
 
 #### Determined Caster
 Prerequisite: monk, Bard or paladin.   
